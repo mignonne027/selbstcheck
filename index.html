@@ -14,7 +14,7 @@
   :root{
     --cream:#EFE9F8;
     --cream-deep:#ECE6F5;
-    --sage:#406F43;
+    --sage:#6F9E5E;
     --sage-soft:#F3F8F0;
     --lilac:#563399;
     --lilac-deep:#563399;
@@ -234,8 +234,8 @@
   }
   .mode-badge{
     display:inline-block;
-    background:var(--sage);
-    color:var(--white);
+    background:#99C680;
+    color:var(--ink);
     font-size:12.5px;
     letter-spacing:2.5px;
     text-transform:uppercase;
@@ -268,9 +268,10 @@
   .cta-card{
     text-align:center;
     background:var(--white);
-    border-radius:999px 999px 26px 26px;
-    padding-top:48px;
+    border-radius:200px 200px 26px 26px / 140px 140px 26px 26px;
+    padding:56px 64px 44px;
   }
+  @media (max-width:480px){.cta-card{padding:48px 28px 36px;border-radius:120px 120px 22px 22px / 80px 80px 22px 22px;}}
 
   /* ============ Bio ============ */
   .bio{
